@@ -934,9 +934,9 @@ nav a[aria-current] {
   width: 100%;
   height: auto;
 }
-@media (min-width: 1051px) {
-  .feature--gala .feature-image {
-    width: 75%;
-    margin-inline: auto;
-  }
+.feature--gala .feature-image {
+  /* 75% of the 70ch paragraph measure, constrained by the available width. */
+  width: min(100%, 52.5ch);
+  margin-inline: auto;
+  padding: 0;
 }
