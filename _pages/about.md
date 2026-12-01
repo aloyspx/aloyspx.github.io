@@ -19,20 +19,19 @@ redirect_from:
   <p class="statement">Learning from medical images.<br>Building tools for clinical care.</p>
 </div>
 
-<figure class="feature feature--method">
+<figure class="feature feature--gala">
   <div class="feature-heading">
-    <h2>DeJEPA — learning beyond the labels</h2>
-    <span class="metadata">MLMI · MICCAI 2026</span>
+    <div><h2>GALA-3D</h2><p class="feature-subtitle">Learning 3D anatomy with fewer labels.</p></div>
+    <div class="feature-actions"><p class="metadata">Preprint · submitted to Medical Image Analysis</p><a class="text-link" href="https://arxiv.org/abs/2611.37515">Read the preprint{% include editorial-arrow.html %}</a></div>
   </div>
-  <div class="feature-image image-scroll" tabindex="0" role="region" aria-label="DeJEPA overview; scroll horizontally on small screens">
-    <a href="{{ '/images/research/dejepa-overview.png' | relative_url }}" aria-label="Open the DeJEPA overview at full resolution"><img src="{{ '/images/research/dejepa-overview.png' | relative_url }}" alt="DeJEPA methodology: overlapping CT crops, shared multi-scale feature extraction, voxel embedding alignment, and SIGReg distribution matching." width="1774" height="887" fetchpriority="high"></a>
+  <div class="feature-image image-scroll" tabindex="0" role="region" aria-label="GALA-3D figure detail; scroll horizontally on small screens">
+    <a href="{{ '/images/research/gala3d-method.png' | relative_url }}" aria-label="Open the full GALA-3D methodology figure"><img src="{{ '/images/research/gala3d-method.png' | relative_url }}" alt="Detail from GALA-3D Figure 1: global and local CT views sampled from related anatomy, alongside the embedding distribution regularization." width="1893" height="2032" fetchpriority="high"></a>
   </div>
   <figcaption>
-    <p>Dense representations from unlabelled 3D images. Our DeJEPA framework learns voxel-level features for medical image segmentation. Above: a simplified visual overview of the training framework, from overlapping CT crops to aligned voxel embeddings.</p>
+    <p>Our latest work combines anatomy-aware global and local views with teacher-free masked latent prediction to make 3D medical image segmentation more label-efficient. Above: a detail from Figure 1 showing view sampling and distribution regularization. Scroll sideways on smaller screens, or open the full framework.</p>
     <div class="link-row">
-      <a class="text-link" href="https://papers.miccai.org/miccai-2026-sat/MLMI_011.html">Read paper{% include editorial-arrow.html %}</a>
-      <a class="text-link" href="https://github.com/aloyspx/De-JEPA">Explore code{% include editorial-arrow.html %}</a>
-      <a class="text-link" href="{{ '/images/research/dejepa-method.png' | relative_url }}">Original paper figure{% include editorial-arrow.html %}</a>
+      <a class="text-link" href="{{ '/portfolio/gala3d/' | relative_url }}">Explore GALA-3D{% include editorial-arrow.html %}</a>
+      <a class="text-link" href="{{ '/images/research/gala3d-method.png' | relative_url }}">Full methodology figure{% include editorial-arrow.html %}</a>
     </div>
   </figcaption>
 </figure>
@@ -76,7 +75,7 @@ redirect_from:
   <div class="section-heading"><h2 id="methods-heading">Learning with less annotation.</h2></div>
   <p>MoDATTS studies how to transfer existing labels between imaging modalities. Our <a href="{{ '/portfolio/portfolio-3/' | relative_url }}">hemorrhage research programme</a> connects learning across annotation protocols with clinical benchmarking. DeJEPA and the GALA-3D preprint develop the complementary question of how much useful anatomy a model can learn before segmentation labels are provided.</p>
   <div class="research-directions">
-    <article><h3>GALA-3D</h3><p class="metadata">arXiv preprint · November 2026</p><p>Global and local anatomical pretraining for 3D segmentation with limited labels. Our latest work combines anatomy-aware view sampling with masked latent prediction.</p><a class="text-link" href="{{ '/publications/2026-gala3d/' | relative_url }}">Read the GALA-3D preprint{% include editorial-arrow.html %}</a></article>
+    <article><h3>DeJEPA</h3><p class="metadata">MLMI · MICCAI 2026</p><p>Dense voxel-level representations from unlabelled medical volumes. Joint-embedding learning and distribution regularization align features across overlapping CT crops without contrastive negative pairs.</p><a class="text-link" href="{{ '/portfolio/dejepa/' | relative_url }}">Explore DeJEPA{% include editorial-arrow.html %}</a></article>
     <article><h3>MoDATTS</h3><p class="metadata">Medical Image Analysis · 2024</p><p>Transfer segmentation between imaging modalities by combining image translation, transformer-based models, and self-training. Co-first-authored work on making better use of existing labels.</p><a class="text-link" href="{{ '/portfolio/modatts/' | relative_url }}">Explore MoDATTS{% include editorial-arrow.html %}</a></article>
     <article><h3>SWITCH: learning across annotation protocols</h3><p class="metadata">SWITCH · MICCAI 2025</p><p>A first-author methods paper combining masked autoencoder pretraining with dataset-specific decoding heads. Four hemorrhage datasets contribute supervision while retaining their different annotation protocols.</p><a class="text-link" href="{{ '/portfolio/switch/' | relative_url }}">Explore the SWITCH paper{% include editorial-arrow.html %}</a></article>
   </div>

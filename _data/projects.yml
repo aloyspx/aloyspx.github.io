@@ -1,6 +1,8 @@
 - title: "GALA-3D"
   subtitle: "Global and local anatomical pretraining."
-  meta: "Self-supervised learning · arXiv preprint · 2026"
+  meta: "Preprint · submitted to Medical Image Analysis · 2026"
+  image: /images/research/gala3d-method.png
+  alt: "GALA-3D framework with anatomy-aware view sampling, shared encoding, and global and dense pretraining objectives."
   url: /portfolio/gala3d/
   description: "Teacher-free pretraining for label-efficient 3D medical image segmentation. Code and weights are forthcoming."
 - title: "DeJEPA"
