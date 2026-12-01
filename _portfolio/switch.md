@@ -1,5 +1,5 @@
 ---
-title: "Self-supervised hemorrhage segmentation"
+title: "SWITCH: learning across hemorrhage annotation protocols"
 collection: portfolio
 excerpt: "Self-supervised pretraining and multi-label decoding for intracranial hemorrhage segmentation, SWITCH 2025."
 ---
@@ -17,6 +17,6 @@ First, masked autoencoder pretraining learns multi-scale features from unlabelle
 
 ## Related work
 
-This study is part of my broader work on intracranial hemorrhage segmentation. See the [challenge and benchmark overview](/portfolio/portfolio-3/) for related projects.
+This is the methods contribution within my [hemorrhage research programme](/portfolio/portfolio-3/). The separate [Radiology Advances study](/publications/2026-hemorrhage-benchmark/) focuses on a multiclass dataset, an nnU-Net benchmark, and independent clinical evaluation. Together, the studies address how to learn from heterogeneous data and how to evaluate the resulting segmentations.
 
 [Read the SWITCH paper](https://doi.org/10.1007/978-3-032-07945-9_9) · [Publication record](/publications/2015-10-01-paper-title-number-4/)

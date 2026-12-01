@@ -23,3 +23,18 @@ vendor/
 # Private editorial working notes
 /CONTENT_SOURCES.md
 /PRODUCT.md
+/DESIGN.md
+/.impeccable/
+/.agents/
+/.codex/
+/.aws/
+/files/
+
+# Source documents shared privately; publish summaries and paper links instead.
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx

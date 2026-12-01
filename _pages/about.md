@@ -41,19 +41,11 @@ redirect_from:
   <h2 id="about-heading" class="section-label">Research<br>with a purpose.</h2>
   <div class="about-copy">
     <p>I'm a PhD researcher in computer engineering at Polytechnique Montréal and CRCHUM, supervised by <a href="https://www.polymtl.ca/expertises/en/kadoury-samuel">Samuel Kadoury</a>. I develop deep learning methods that make better use of medical images, especially when expert annotations are scarce.</p>
-    <p>My work connects self-supervised learning, cross-modality segmentation, and longitudinal imaging. The clinical goal is to help track disease and understand treatment response, including in head and neck cancer.</p>
-    <p>I'm equally interested in what happens beyond the model: working with clinicians, building useful prototypes, and exploring how research becomes a medical tool. Outside the lab, you'll often find me at the rink.</p>
+    <p>I came to medical AI through movement analysis and clinical prototyping. Developing XAct with radiology collaborators taught me to start from a practical measurement problem. My doctoral work brings that perspective to segmentation: transferring existing annotations between modalities, learning from heterogeneous datasets, and building reusable 3D representations.</p>
+    <p>The longer-term direction is to connect these methods to treatment-day imaging in head and neck cancer: studying tumour evolution and investigating how imaging and clinical data could support outcome modelling. Outside the lab, you'll often find me at the rink.</p>
     <div class="link-row"><a class="text-link" href="{{ '/cv/' | relative_url }}">Experience &amp; CV{% include editorial-arrow.html %}</a><a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar{% include editorial-arrow.html %}</a></div>
   </div>
   <figure><img class="portrait" src="{{ '/images/profile_pic.png' | relative_url }}" alt="Portrait of Aloys Portafaix" width="800" height="800" loading="lazy"><figcaption class="portrait-note">Based in Montréal.<br>English &amp; French.</figcaption></figure>
-</section>
-
-<section class="section" aria-labelledby="methods-heading">
-  <div class="section-heading"><h2 id="methods-heading">Learning with less annotation.</h2></div>
-  <div class="research-directions">
-    <article><h3>MoDATTS</h3><p class="metadata">Medical Image Analysis · 2024</p><p>Transfer segmentation between imaging modalities by combining image translation, transformer-based models, and self-training. Co-first-authored work on making better use of existing labels.</p><a class="text-link" href="{{ '/portfolio/modatts/' | relative_url }}">Explore MoDATTS{% include editorial-arrow.html %}</a></article>
-    <article><h3>Self-supervised hemorrhage segmentation</h3><p class="metadata">SWITCH · MICCAI 2025</p><p>Learn from unlabelled head CT scans, then combine datasets with different annotation protocols through multi-label decoding. A two-stage framework for intracranial hemorrhage segmentation.</p><a class="text-link" href="{{ '/portfolio/switch/' | relative_url }}">Explore the SWITCH paper{% include editorial-arrow.html %}</a></article>
-  </div>
 </section>
 
 <section class="section" aria-labelledby="tools-heading">
@@ -75,8 +67,18 @@ redirect_from:
     </div>
   </article>
   <div class="research-directions">
-    <article><h3>Learning across scans and time.</h3><p>My doctoral research explores learning from unlabelled volumes, transferring segmentation between imaging modalities, and extracting information about tumour evolution during radiotherapy.</p><a class="text-link" href="{{ '/portfolio/portfolio-4/' | relative_url }}">Longitudinal imaging project{% include editorial-arrow.html %}</a></article>
+    <article><h3>Learning across scans and time.</h3><p>My doctoral direction connects reusable 3D features, CT-to-CBCT tumour segmentation, and longitudinal outcome modelling in head and neck cancer. These research objectives build on the segmentation studies below.</p><a class="text-link" href="{{ '/portfolio/doctoral-research/' | relative_url }}">Doctoral research direction{% include editorial-arrow.html %}</a></article>
     <article><h3>From movement research to HurtBlocker.</h3><p>My earlier work on Kinect integration and real-time joint depth estimation and correction contributed to the wider research effort behind HurtBlocker. My role was a focused research contribution within a larger team.</p><a class="text-link" href="{{ '/portfolio/portfolio-2/' | relative_url }}">Movement analysis work{% include editorial-arrow.html %}</a></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="methods-heading">
+  <div class="section-heading"><h2 id="methods-heading">Learning with less annotation.</h2></div>
+  <p>MoDATTS studies how to transfer existing labels between imaging modalities. Our <a href="{{ '/portfolio/portfolio-3/' | relative_url }}">hemorrhage research programme</a> connects learning across annotation protocols with clinical benchmarking. DeJEPA and the GALA-3D preprint develop the complementary question of how much useful anatomy a model can learn before segmentation labels are provided.</p>
+  <div class="research-directions">
+    <article><h3>GALA-3D</h3><p class="metadata">arXiv preprint · November 2026</p><p>Global and local anatomical pretraining for 3D segmentation with limited labels. Our latest work combines anatomy-aware view sampling with masked latent prediction.</p><a class="text-link" href="{{ '/publications/2026-gala3d/' | relative_url }}">Read the GALA-3D preprint{% include editorial-arrow.html %}</a></article>
+    <article><h3>MoDATTS</h3><p class="metadata">Medical Image Analysis · 2024</p><p>Transfer segmentation between imaging modalities by combining image translation, transformer-based models, and self-training. Co-first-authored work on making better use of existing labels.</p><a class="text-link" href="{{ '/portfolio/modatts/' | relative_url }}">Explore MoDATTS{% include editorial-arrow.html %}</a></article>
+    <article><h3>SWITCH: learning across annotation protocols</h3><p class="metadata">SWITCH · MICCAI 2025</p><p>A first-author methods paper combining masked autoencoder pretraining with dataset-specific decoding heads. Four hemorrhage datasets contribute supervision while retaining their different annotation protocols.</p><a class="text-link" href="{{ '/portfolio/switch/' | relative_url }}">Explore the SWITCH paper{% include editorial-arrow.html %}</a></article>
   </div>
 </section>
 
@@ -89,6 +91,7 @@ redirect_from:
 <section class="section" aria-labelledby="news-heading">
   <div class="section-heading"><h2 id="news-heading">A few recent updates.</h2></div>
   <ul class="news-list">
+    <li><time datetime="2026-11-27">Nov 2026</time><p><strong>GALA-3D preprint.</strong> Our latest work on label-efficient 3D medical image segmentation is <a href="https://arxiv.org/abs/2611.37515">now on arXiv</a>.</p></li>
     <li><time datetime="2026">2026</time><p><strong>DeJEPA at MLMI.</strong> Our work on dense self-supervised representations is available through <a href="https://papers.miccai.org/miccai-2026-sat/MLMI_011.html">MICCAI's open-access proceedings</a>, with <a href="https://github.com/aloyspx/De-JEPA">reproduction code</a>.</p></li>
     <li><time datetime="2026-08">Aug 2026</time><p><strong>New paper in Radiology Advances.</strong> Our <a href="https://doi.org/10.1093/radadv/umag036">multiclass head CT segmentation study</a> evaluates intracerebral hemorrhage, intraventricular hemorrhage, and perihematomal edema.</p></li>
     <li><time datetime="2026-05">May 2026</time><p><strong>NSERC doctoral scholarship.</strong> My doctoral research is supported by a Canada Graduate Research Scholarship – Doctoral (CGRS D).</p></li>

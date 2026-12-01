@@ -1,3 +1,8 @@
+- title: "GALA-3D"
+  subtitle: "Global and local anatomical pretraining."
+  meta: "Self-supervised learning · arXiv preprint · 2026"
+  url: /portfolio/gala3d/
+  description: "Teacher-free pretraining for label-efficient 3D medical image segmentation. Code and weights are forthcoming."
 - title: "DeJEPA"
   subtitle: "Dense features from unlabelled medical volumes."
   meta: "Self-supervised learning · MLMI 2026"
@@ -21,11 +26,11 @@
   alt: "MoDATTS research figure comparing cross-modality brain tumour segmentation performance across four MRI contrasts."
   url: /portfolio/modatts/
   description: "Combining image translation, transformer-based segmentation, and self-training to reduce reliance on annotations in a target imaging modality. Co-first-authored work with Malo Alefsen de Boisredon d’Assier."
-- title: "Self-supervised hemorrhage segmentation"
-  subtitle: "Pretraining meets multi-label decoding."
-  meta: "SWITCH · MICCAI 2025"
+- title: "SWITCH: learning across annotation protocols"
+  subtitle: "Making heterogeneous labels useful together."
+  meta: "Methods paper · SWITCH · MICCAI 2025"
   url: /portfolio/switch/
-  description: "A two-stage framework that learns from unlabelled head CT scans and combines segmentation datasets with different annotation protocols through dataset-specific decoding heads."
+  description: "My first-author methods contribution within the hemorrhage research programme: masked autoencoder pretraining and dataset-specific decoding heads for joint learning from four segmentation datasets."
 - title: "Movement analysis & HurtBlocker"
   subtitle: "A research contribution to a larger clinical tool."
   meta: "Kinect integration · Real-time pose estimation · EMBC 2021"
@@ -33,11 +38,16 @@
   alt: "Research prototype for Kinect-based athletic movement assessment."
   url: /portfolio/portfolio-2/
   description: "My contributions included Azure Kinect integration and real-time joint depth estimation and correction. This research formed part of the wider work behind HurtBlocker; I contributed to a focused part of the project."
-- title: "Intracranial hemorrhage segmentation"
-  subtitle: "Learning across datasets and annotation protocols."
-  meta: "Medical image segmentation · SWITCH 2025 · Radiology Advances 2026"
+- title: "Intracranial hemorrhage research programme"
+  subtitle: "From challenge participation to clinical benchmarks."
+  meta: "MBH-Seg 2024 · SWITCH 2025 · Radiology Advances 2026"
   url: /portfolio/portfolio-3/
-  description: "Work spanning the MBH-Seg challenge, self-supervised pretraining, multi-label decoding, and baseline model development for a multiclass head CT dataset and benchmark."
+  description: "A connected programme with Laurent Létourneau-Guillon and Samuel Kadoury, spanning challenge participation, learning methods, and clinical evaluation. My contribution to the collaborative Radiology Advances study focused on baseline models, validation, and manuscript preparation."
+- title: "Doctoral research direction"
+  subtitle: "Learning from scans, modalities, and time."
+  meta: "Research objectives · Head and neck cancer"
+  url: /portfolio/doctoral-research/
+  description: "Connecting reusable 3D representations, CT-to-CBCT tumour segmentation, and longitudinal outcome modelling. The proposed clinical application is HPV-associated oropharyngeal cancer; these objectives extend beyond the published segmentation studies."
 - title: "Longitudinal CBCT representations"
   subtitle: "Exploring features of treatment-day scans."
   meta: "Causal representation learning · Research course project"

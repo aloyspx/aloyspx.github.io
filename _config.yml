@@ -77,6 +77,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  preprints:
+    title: 'Preprints'
   manuscripts:
     title: 'Journal Articles'    
   conferences:
@@ -156,8 +158,16 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  - files
+  - "*.pdf"
+  - "*.doc"
+  - "*.docx"
+  - "*.ppt"
+  - "*.pptx"
+  - "*.xls"
+  - "*.xlsx"
+  - .aws
   - PRODUCT.md
   - DESIGN.md
   - CONTENT_SOURCES.md

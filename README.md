@@ -31,6 +31,6 @@ bundle exec jekyll build
 
 The main pages use `_layouts/editorial*.html`, `assets/css/editorial.css`, and `assets/js/editorial.js`. Fonts are self-hosted in `assets/fonts/`, with their licenses. Publications remain readable without JavaScript; filtering progressively enhances the index. Videos load on demand and do not autoplay.
 
-`DESIGN.md` and shared `.impeccable/` files record the design system and are excluded from the generated website. Private editorial working notes (`PRODUCT.md` and `CONTENT_SOURCES.md`), local dependencies, editor state, and runtime review files are ignored by Git.
+This repository contains the website source and public assets. Private source documents, editorial notes, local design briefs, dependencies, and editor state are excluded from version control and the generated website.
 
 The repository originated from [Academic Pages](https://github.com/academicpages/academicpages.github.io), based on Minimal Mistakes. Existing legacy layouts and routes are retained. See `LICENSE` for the original theme license.
