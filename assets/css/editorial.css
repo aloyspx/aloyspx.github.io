@@ -914,3 +914,29 @@ nav a[aria-current] {
   aspect-ratio: auto;
   object-fit: contain;
 }
+.research-overview {
+  margin-top: 24px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+.research-overview summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.research-overview summary .metadata {
+  display: inline-block;
+  margin-inline-start: 12px;
+}
+.research-overview-content {
+  padding-top: 24px;
+}
+.research-overview-content img {
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 1051px) {
+  .feature--gala .feature-image {
+    width: 75%;
+    margin-inline: auto;
+  }
+}

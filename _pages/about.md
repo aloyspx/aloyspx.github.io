@@ -36,6 +36,19 @@ redirect_from:
   </figcaption>
 </figure>
 
+<details class="research-overview">
+  <summary>Earlier work: DeJEPA <span class="metadata">MLMI · MICCAI 2026</span></summary>
+  <div class="research-overview-content">
+    <a href="{{ '/images/research/dejepa-overview.png' | relative_url }}" aria-label="Open the DeJEPA overview at full resolution"><img src="{{ '/images/research/dejepa-overview.png' | relative_url }}" alt="Simplified DeJEPA overview: overlapping CT crops, shared multi-scale features, corresponding voxel alignment, and SIGReg distribution regularization." width="1774" height="887" loading="lazy"></a>
+    <p class="figure-note">Simplified, AI-assisted method overview. DeJEPA learns dense voxel-level features from unlabelled medical volumes.</p>
+    <div class="link-row">
+      <a class="text-link" href="https://papers.miccai.org/miccai-2026-sat/MLMI_011.html">Read the DeJEPA paper{% include editorial-arrow.html %}</a>
+      <a class="text-link" href="https://github.com/aloyspx/De-JEPA">Code{% include editorial-arrow.html %}</a>
+      <a class="text-link" href="{{ '/portfolio/dejepa/' | relative_url }}">Explore DeJEPA{% include editorial-arrow.html %}</a>
+    </div>
+  </div>
+</details>
+
 <section class="section about-grid" aria-labelledby="about-heading">
   <h2 id="about-heading" class="section-label">Research<br>with a purpose.</h2>
   <div class="about-copy">
