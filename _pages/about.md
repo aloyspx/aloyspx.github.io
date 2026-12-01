@@ -25,10 +25,10 @@ redirect_from:
     <div class="feature-actions"><p class="metadata">Preprint · submitted to Medical Image Analysis</p><a class="text-link" href="https://arxiv.org/abs/2611.37515">Read the preprint{% include editorial-arrow.html %}</a></div>
   </div>
   <div class="feature-image image-scroll" tabindex="0" role="region" aria-label="GALA-3D simplified overview; scroll horizontally on small screens">
-    <a href="{{ '/images/research/gala3d-overview-v2.png' | relative_url }}" aria-label="Open the simplified GALA-3D overview at full resolution"><img src="{{ '/images/research/gala3d-overview-v2.png' | relative_url }}" alt="Simplified GALA-3D overview: anatomy-aware CT views and a masked global view pass through a shared 3D ViT, with global consistency and masked latent prediction objectives regularized by SIGReg." width="1774" height="887" fetchpriority="high"></a>
+    <a href="{{ '/images/research/gala3d-overview-source.png' | relative_url }}" aria-label="Open the simplified GALA-3D overview at full resolution"><img src="{{ '/images/research/gala3d-overview-source.png' | relative_url }}" alt="Simplified GALA-3D overview: anatomy-aware CT views and a masked global view pass through a shared 3D ViT, with global consistency and masked latent prediction objectives regularized by SIGReg." width="2000" height="1000" fetchpriority="high"></a>
   </div>
   <figcaption>
-    <p>Our latest work combines anatomy-aware global and local views with teacher-free masked latent prediction to make 3D medical image segmentation more label-efficient. Above: a simplified, AI-assisted method overview. Scroll sideways on smaller screens, or open the image at full resolution.</p>
+    <p>Our latest work combines anatomy-aware global and local views with teacher-free masked latent prediction to make 3D medical image segmentation more label-efficient. Above: a simplified method overview using the original paper’s visuals. Scroll sideways on smaller screens, or open the image at full resolution.</p>
     <div class="link-row">
       <a class="text-link" href="{{ '/portfolio/gala3d/' | relative_url }}">Explore GALA-3D{% include editorial-arrow.html %}</a>
       <a class="text-link" href="{{ '/images/research/gala3d-method.png' | relative_url }}">Full methodology figure{% include editorial-arrow.html %}</a>

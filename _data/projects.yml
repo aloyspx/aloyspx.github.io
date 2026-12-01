@@ -1,7 +1,7 @@
 - title: "GALA-3D"
   subtitle: "Global and local anatomical pretraining."
   meta: "Preprint · submitted to Medical Image Analysis · 2026"
-  image: /images/research/gala3d-overview-v2.png
+  image: /images/research/gala3d-overview-source.png
   alt: "Simplified GALA-3D overview with anatomy-aware views, a shared 3D ViT, global consistency, and masked latent prediction."
   url: /portfolio/gala3d/
   description: "Teacher-free pretraining for label-efficient 3D medical image segmentation. Code and weights are forthcoming."

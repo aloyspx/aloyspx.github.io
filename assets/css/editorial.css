@@ -907,7 +907,7 @@ nav a[aria-current] {
 }
 .feature--gala .feature-image img {
   height: auto;
-  max-height: 460px;
+  max-height: none;
   aspect-ratio: auto;
   object-fit: contain;
 }
