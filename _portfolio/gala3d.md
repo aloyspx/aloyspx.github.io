@@ -10,9 +10,9 @@ GALA-3D combines anatomy-aware multi-view sampling and masked latent prediction 
 
 **Aloys Portafaix, Laurent Létourneau-Guillon, and Samuel Kadoury** · arXiv preprint, November 2026 · submitted to *Medical Image Analysis*
 
-![Simplified GALA-3D methodology: anatomy-aware global and local views and a masked global view pass through a shared 3D ViT; the two objectives combine global consistency and masked latent prediction with SIGReg regularization.](/images/research/gala3d-overview.png)
+![Simplified GALA-3D methodology: anatomy-aware global and local views and a masked global view pass through a shared 3D ViT; the two objectives combine global consistency and masked latent prediction with SIGReg regularization.](/images/research/gala3d-overview-v2.png)
 
-*Simplified, AI-assisted method overview. [Open at full resolution](/images/research/gala3d-overview.png) · [Original Figure 1 from the paper](/images/research/gala3d-method.png).*
+*Simplified, AI-assisted method overview. [Open at full resolution](/images/research/gala3d-overview-v2.png) · [Original Figure 1 from the paper](/images/research/gala3d-method.png).*
 
 [Publication details](/publications/2026-gala3d/) · [Read the preprint](https://arxiv.org/abs/2611.37515)
 
