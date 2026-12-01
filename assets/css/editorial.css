@@ -906,6 +906,9 @@ nav a[aria-current] {
   margin-top: 8px;
 }
 .feature--gala .feature-image img {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   height: auto;
   max-height: none;
   aspect-ratio: auto;
